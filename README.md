@@ -8,11 +8,13 @@ Full-stack software engineer in San Salvador, El Salvador. I build with Python, 
 
 | If you want to see | Look at |
 |---|---|
-| Backend: PostgreSQL, concurrency, failure handling | [creator-outreach-api](https://github.com/fjpa654/creator-outreach-api): FastAPI service for creator outreach, with approval before sending and exact daily caps. Reference project |
-| AI in a workflow, with guardrails | [lead-intake-demo](https://github.com/fjpa654/lead-intake-demo): TypeScript lead qualification with validated model output, deduplication and human approval. Demo with synthetic data |
-| Tools for agents | [desktop-control](https://github.com/fjpa654/desktop-control): lets an AI agent see and operate a macOS or Windows desktop |
+| Backend: PostgreSQL, concurrency, failure handling | creator-outreach-api: FastAPI service for creator outreach, with approval before sending and exact daily caps. Reference project |
+| AI in a workflow, with guardrails | lead-intake-demo: TypeScript lead qualification with validated model output, deduplication and human approval. Demo with synthetic data |
+| Tools for agents | desktop-control: lets an AI agent see and operate a macOS or Windows desktop |
 | Software used at a live event | [Case study: live raffle](case-studies/live-raffle.md): 969 people registered in four hours. Client code is private |
 | Unreliable third-party APIs | [Case study: video publisher](case-studies/video-publisher.md): 38 publishing jobs on YouTube and TikTok. Code is private |
+
+The code for these projects is private. I'm happy to walk through it on a call.
 
 ## Live sites
 
@@ -22,7 +24,7 @@ Full-stack software engineer in San Salvador, El Salvador. I build with Python, 
 ## How I work with AI
 
 1. **Requirements before code.** I write what must be true, then ask for a plan and review it before any file changes.
-2. **Project context in the repository.** For example, [this CLAUDE.md](https://github.com/fjpa654/creator-outreach-api/blob/main/CLAUDE.md).
+2. **Project context in the repository.** For example, creator-outreach-api has a CLAUDE.md with its rules and commands.
 3. **Tests that can fail.** For a lock or a guard, remove it once and check that a test breaks.
 4. **A person approves anything that leaves the system:** messages, posts and deployments.
 

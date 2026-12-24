@@ -22,4 +22,4 @@ I publish short videos on several platforms. If an upload times out, the platfor
 - 91 automated tests.
 - An Instagram adapter is written and tested, but hasn't published any videos yet.
 
-I used the same idea in [creator-outreach-api](https://github.com/fjpa654/creator-outreach-api), where the code is public.
+I used the same idea in creator-outreach-api, a private reference project.
